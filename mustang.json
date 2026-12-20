@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" I ", "IRI", "BIB"],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "R": {"item": "minecraft:redstone_block"},
+    "B": {"item": "minecraft:black_dye"}
+  },
+  "result": {"id": "mustangmod:mustang", "count": 1}
+}
